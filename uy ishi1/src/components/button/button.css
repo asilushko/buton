@@ -1,0 +1,49 @@
+button {
+  border: none;
+  outline: none;
+  padding: 14px 28px;
+  margin: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 12px;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+/* RANGLAR */
+.red {
+  background: linear-gradient(135deg, #ff2b2b, #ff5858);
+}
+
+.green {
+  background: linear-gradient(135deg, #00c853, #00e676);
+}
+
+.blue {
+  background: linear-gradient(135deg, #2979ff, #00b0ff);
+}
+
+.black {
+  background: linear-gradient(135deg, #232526, #414345);
+}
+
+.randomcolor {
+  background: linear-gradient(135deg, #7f00ff, #e100ff);
+}
+
+/* HOVER EFFEKT */
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  filter: brightness(1.15);
+}
+
+/* BOSILGANDA */
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
